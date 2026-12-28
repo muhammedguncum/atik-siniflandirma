@@ -1,0 +1,17 @@
+# Veri seti ve eğitilmiş modeller
+data/
+*.zip
+*.keras
+*.h5
+
+# Deney çıktısı
+deney_sonuclari.csv
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Anahtarlar
+.env
+kaggle.json
